@@ -235,6 +235,7 @@ Today, every $ARTH holder is part of that circle. Every transaction pollinates t
 
 - **Twitter**: [@sirArthurium](https://x.com/sirArthurium)
 - **Website**: [arthurium.xyz](https://arthurium.xyz)
+- **Telegram**:[sirarthurium](https://t.me/sirarthurium)
 
 ---
 
